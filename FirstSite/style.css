@@ -5,13 +5,13 @@
 :root {
   /* FOR THE BACKGROUNDS */
     --bg-color: #ffffff;
-    --header-bg: #b7b7b7;
+    --header-bg: #5ca3ea;
     --sidebar-bg: #7d7d7d;
     --content-bg: #5f5f5f;
 
     /* FOR THE TEXT */
     --secondary-text: #000000;
-    --text-main: #ff0000;
+    --text-main: #6d1d9e;
 
     /* BACKGROUND IMAGES */
     --bg-image: url('img/mosaic.jpg');
@@ -20,7 +20,7 @@
     --sidebar-bg-image: url('img/carpet.jpg');
   
     /* FONTS */
-    --font-header: 'Font2';
+    --font-header: 'Font';
     --font-body: 'Font';
   
     /* LITTLE LOGO IMAGE THING */
